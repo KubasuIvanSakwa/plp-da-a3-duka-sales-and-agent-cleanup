@@ -1,1 +1,5 @@
-# plp-da-a3-duka-sales-and-agent-cleanup
+- Duka Electronics generated **KES 71,792,500** across **1,000** orders from January to June 2026, led by **Nairobi** with **KES 26,106,100** (**36.4%** of total revenue).
+- **Laptop** ranked first in revenue at **KES 41,535,000**, while **Tablet** led unit sales volume with **691** units sold.
+- Weekday sales delivered **723** orders totaling **KES 51,856,200** (average **KES 71,724**/order), compared to **277** weekend orders averaging **KES 71,972**/order.
+- Monthly revenue peaked in **April** at **KES 13,518,300** and bottomed in **June** at **KES 10,903,400**, a **24.0%** spread between best and worst months.
+- High-tier **Premium** (≥ KES 28,000) online orders from **Nairobi** and **Mombasa** totaled **83** orders worth **KES 10,218,000**.
